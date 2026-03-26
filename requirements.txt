@@ -1,0 +1,11 @@
+networkx
+pandas
+numpy
+pyarrow
+torch
+torch_geometric
+fastapi
+uvicorn
+streamlit
+scikit-learn
+streamlit-agraph
