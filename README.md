@@ -26,7 +26,7 @@ Ensure you have Python 3.10+ installed.
 ### 2. Environment Setup
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/vigil-graph.git
+git clone https://github.com/m9ahmad/aml-python.git
 cd vigil-graph
 
 # Setup virtual environment
@@ -89,4 +89,4 @@ The UI follows the **Antigravity** design system:
 Distributed under the MIT License. See `LICENSE` for more information.
 
 ---
-*Created by [Your Name] as a SOTA 2026 AML demonstration.*
+*Created by Mahad Ahmad as a SOTA 2026 AML demonstration.*
