@@ -18,6 +18,8 @@ VIGIL.graph is a high-fidelity Anti-Money Laundering (AML) platform that moves b
 - **🏗️ Data Factory:** A custom synthetic graph generator producing 5k nodes and 15k transactions with 8 specific "Truth" laundering injections.
 - **⚖️ Explainable AI:** Implementation of `get_influence_path()` via GNNExplainer to trace the exact edges responsible for an alert.
 
+![Dashboard Preview](assets/dashboard_preview.png)
+
 ## 🚀 Quick Start
 
 ### 1. Requirements
