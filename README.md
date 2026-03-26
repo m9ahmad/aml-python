@@ -1,4 +1,4 @@
-# VIGIL.graph 🛡️🕸️
+# VIGIL.graph 
 **2026 SOTA AML Detection & Forensic GNN Platform**
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
@@ -77,7 +77,7 @@ vigil_graph/
 
 ---
 
-## 🎨 Aesthetic: Antigravity 2026
+## Aesthetic: 
 The UI follows the **Antigravity** design system:
 - **Primary:** Dark Mode (#0b0f19)
 - **Accents:** Neon Orange (#fb923c), Amber Glare (#f97316)
@@ -85,7 +85,7 @@ The UI follows the **Antigravity** design system:
 
 ---
 
-## 🛡️ License
+## License
 Distributed under the MIT License. See `LICENSE` for more information.
 
 ---
